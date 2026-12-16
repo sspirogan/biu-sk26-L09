@@ -1,0 +1,31 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Operating system, editors and local agent state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/
+.codex/
+runs/codex/.lock
+
+# Local authentication and secrets
+.env
+.env.*
+!.env.example
+.netrc
+auth.json
+credentials*.json
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx

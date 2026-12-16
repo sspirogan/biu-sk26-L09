@@ -1,0 +1,1 @@
+Across both texts, word noise hurt translation quality more than character noise at both 20% and 40%, with all three mean scores lower for word noise. The metrics agreed on that ranking but differed at 20% character noise, where mean Levenshtein similarity rose from 0.724 to 0.767 while cosine similarity and the normalized judge score fell.

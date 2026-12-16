@@ -1,0 +1,41 @@
+{
+  "model": "gemini-4-hydrogen-medium",
+  "pair": {
+    "original": "Dr. Cohen did not approve the budget for 2025, because the report arrived late.",
+    "final": "Dr. Kahn approved the budget for 2025, although the report arrived late."
+  },
+  "computed_metrics": {
+    "levenshtein_sim": 0.759494,
+    "cosine_sim": 0.684515,
+    "cosine_dist": 0.315485
+  },
+  "conversation_id": "645e475e-f1ab-4c96-a9df-0e0b8329f228",
+  "status": "SUCCESS",
+  "duration_seconds": 5.060607,
+  "num_turns": 1,
+  "usage": {
+    "input_tokens": 11006,
+    "output_tokens": 906,
+    "thinking_tokens": 805,
+    "cache_read_tokens": 0,
+    "total_tokens": 11912
+  },
+  "raw_stdout": "{\"conversation_id\":\"645e475e-f1ab-4c96-a9df-0e0b8329f228\",\"status\":\"SUCCESS\",\"response\":\"{\\\"score\\\":1,\\\"meaning_preserved\\\":false,\\\"names_ok\\\":false,\\\"numbers_ok\\\":true,\\\"negation_ok\\\":false,\\\"invented\\\":false,\\\"cosine_sim\\\":0.684515,\\\"levenshtein_sim\\\":0.759494,\\\"reason\\\":\\\"Negation flipped (did not approve -\\u003e approved), name changed (Dr. Cohen -\\u003e Dr. Kahn), and causal relation (because) changed to concessive (although).\\\"}\\n\",\"duration_seconds\":5.060607,\"num_turns\":1,\"usage\":{\"input_tokens\":11006,\"output_tokens\":906,\"thinking_tokens\":805,\"cache_read_tokens\":0,\"total_tokens\":11912}}\n",
+  "raw_stderr": "",
+  "raw_response": "{\"score\":1,\"meaning_preserved\":false,\"names_ok\":false,\"numbers_ok\":true,\"negation_ok\":false,\"invented\":false,\"cosine_sim\":0.684515,\"levenshtein_sim\":0.759494,\"reason\":\"Negation flipped (did not approve -> approved), name changed (Dr. Cohen -> Dr. Kahn), and causal relation (because) changed to concessive (although).\"}\n",
+  "parsed_verdict": {
+    "score": 1,
+    "meaning_preserved": false,
+    "names_ok": false,
+    "numbers_ok": true,
+    "negation_ok": false,
+    "invented": false,
+    "cosine_sim": 0.684515,
+    "levenshtein_sim": 0.759494,
+    "reason": "Negation flipped (did not approve -> approved), name changed (Dr. Cohen -> Dr. Kahn), and causal relation (because) changed to concessive (although)."
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

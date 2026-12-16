@@ -1,0 +1,11 @@
+id,text,noise,level,cosine_sim,levenshtein_sim,judge_score,meaning_preserved,input_tokens,output_tokens,cost_usd,seconds
+t1_none_0,t1,none,0,0.933524,0.702156,5,true,37890,610,,23.106
+t1_char_0.2,t1,char,0.2,0.969949,0.793872,5,true,37983,581,,22.183
+t1_char_0.4,t1,char,0.4,0.771248,0.662841,3,false,38003,597,,22.177
+t1_word_0.2,t1,word,0.2,0.650381,0.643525,1,false,37932,636,,23.276
+t1_word_0.4,t1,word,0.4,0.435718,0.46831,1,false,38064,775,,25.878
+t2_none_0,t2,none,0,0.98417,0.745514,4,true,37834,543,,21.806
+t2_char_0.2,t2,char,0.2,0.706243,0.74026,2,false,37908,543,,21.906
+t2_char_0.4,t2,char,0.4,0.892164,0.638047,1,false,37967,573,,21.828
+t2_word_0.2,t2,word,0.2,0.816545,0.651515,1,false,37809,530,,22.472
+t2_word_0.4,t2,word,0.4,0.445573,0.478324,1,false,37872,574,,22.975
